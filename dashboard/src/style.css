@@ -1,0 +1,294 @@
+:root {
+  font:
+    15px/1.5 Roboto,
+    Arial,
+    sans-serif;
+  color: #173440;
+  background: #f0f4f5;
+  --paper: white;
+  --muted: #546875;
+  --soft: #f0f4f5;
+  --selected: #e2efff;
+}
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+ol,
+dl,
+dd {
+  margin: 0;
+}
+header {
+  background: #04232e;
+  color: white;
+}
+nav,
+main,
+.line,
+nav strong,
+.facts {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+main,
+nav {
+  max-width: 1580px;
+  margin: auto;
+  padding: 0 3vw;
+}
+nav {
+  height: 70px;
+}
+nav strong {
+  font-size: 22px;
+  letter-spacing: -0.7px;
+  margin-right: 28px;
+  gap: 8px;
+}
+button,
+select {
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+  border: 0;
+  background: transparent;
+  border-radius: 9px;
+  padding: 9px 16px;
+}
+button:hover,
+select {
+  background: var(--soft);
+}
+nav button:hover,
+nav button[aria-pressed="true"] {
+  background: #214655;
+}
+main {
+  align-items: flex-start;
+  padding-block: 24px;
+  gap: 22px;
+}
+section {
+  background: var(--paper);
+  border-radius: 16px;
+  padding: 22px;
+  margin-bottom: 18px;
+  overflow-wrap: anywhere;
+}
+.queue {
+  width: 326px;
+  flex-shrink: 0;
+  padding: 16px;
+  position: sticky;
+  top: 10px;
+}
+.queue h2 {
+  padding: 4px 6px;
+}
+.queue h2 code {
+  color: var(--muted);
+  font-size: 14px;
+}
+select {
+  width: 100%;
+  margin-bottom: 14px;
+}
+.list {
+  overflow: auto;
+  max-height: calc(100vh - 255px);
+}
+.list button {
+  width: 100%;
+  text-align: left;
+  padding: 14px 12px;
+  display: grid;
+  gap: 6px;
+  grid-template-columns: 100%;
+  margin-bottom: 4px;
+}
+.list button[aria-current="true"] {
+  background: var(--selected);
+  box-shadow: inset 0 0 0 2px #3283f0;
+}
+.summary {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--muted);
+  font-size: 13px;
+}
+article {
+  flex: 1;
+  min-width: 0;
+}
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(265px, 1fr);
+  gap: 18px;
+}
+.line {
+  justify-content: space-between;
+}
+code,
+.facts b:last-child,
+dd {
+  font:
+    500 13px "JetBrains Mono",
+    monospace;
+}
+.hero {
+  padding: 26px;
+}
+.hero code {
+  font-size: 15px;
+}
+h1 {
+  font-size: clamp(22px, 2vw, 32px);
+  letter-spacing: -0.7px;
+  line-height: 1.2;
+  margin: 16px 0 24px;
+}
+h2 {
+  font-size: 19px;
+  margin-bottom: 12px;
+  letter-spacing: -0.3px;
+}
+h3 {
+  font-size: 16px;
+  margin: 20px 0 6px;
+}
+p {
+  margin: 6px 0 12px;
+}
+.facts {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.facts div,
+.muted,
+small,
+dt {
+  color: var(--muted);
+  font-size: 14px;
+}
+.facts b:last-child {
+  display: block;
+  color: #175eb3;
+  font-size: 15px;
+  margin-top: 3px;
+}
+.badge {
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  color: #745000;
+  background: #fff0c2;
+  padding: 4px 10px;
+  border-radius: 18px;
+}
+.badge[data-state="decided"] {
+  color: #075743;
+  background: #c9f3df;
+}
+.badge[data-state="in progress"] {
+  background: #cbdffb;
+  color: #124c90;
+}
+.badge[data-state="waiting for sign-off"] {
+  background: #ffdfda;
+  color: #912c21;
+}
+.expense,
+details {
+  padding: 10px 0;
+}
+small {
+  display: block;
+  font-size: 12px;
+}
+summary {
+  cursor: pointer;
+  font-weight: 500;
+}
+ol {
+  padding-left: 20px;
+}
+.events li {
+  padding: 6px;
+}
+.events li::marker {
+  color: #3283f0;
+}
+.action {
+  background: #0065ed;
+  color: white;
+  font-weight: bold;
+}
+.action:hover {
+  background: #104da0;
+}
+dl {
+  padding: 8px;
+}
+dd {
+  margin-bottom: 6px;
+}
+.instructions {
+  max-width: 760px;
+  margin: 30px auto;
+  white-space: pre-line;
+}
+@media (max-width: 1120px) {
+  .columns {
+    display: block;
+  }
+  .queue {
+    width: 300px;
+  }
+}
+@media (max-width: 760px) {
+  main {
+    display: block;
+    padding: 12px;
+  }
+  .queue {
+    position: static;
+    width: 100%;
+  }
+  .list {
+    max-height: 175px;
+  }
+  nav {
+    gap: 4px;
+  }
+  nav strong {
+    font-size: 16px;
+    margin-right: auto;
+  }
+  nav button {
+    padding: 8px;
+    font-size: 13px;
+  }
+  section,
+  .hero {
+    padding: 16px;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #e4eefd;
+    background: #04232e;
+    --paper: black;
+    --soft: #153743;
+    --muted: #adc3ce;
+    --selected: #16314a;
+    color-scheme: dark;
+  }
+  .facts b:last-child {
+    color: #92c3ff;
+  }
+}

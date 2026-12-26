@@ -4,19 +4,19 @@
 
 From Google Fonts:
 
-- **Headings and body**: Instrument Sans
-- **Accent (a tagline or a quote)**: Instrument Serif
+- **Headings and body**: Roboto
+- **Accent (a tagline or a quote)**: Roboto
 - **Code, numbers and identifiers**: JetBrains Mono
 
 ## Colors
 
-- **Primary**: Sea Green `#06D6A0`, Midnight text
-- **Secondary**: Marigold `#FFC145`, Midnight text
-- **Tertiary**: Coral `#F78C6B`, Midnight text
-- **Information**: Cerulean `#118AB2`, white text
-- **Highlight or alert**: Raspberry `#EF476F`, white text
-- **Ink on light backgrounds**: Midnight `#073B4C`
-- **Ink on dark backgrounds**: Sea Mist `#CDD8DB`
+- **Primary**: `#3283f0`, Midnight text
+- **Secondary**: `#cbdffb`, Midnight text
+- **Tertiary**: `#A0D067`, Midnight text
+- **Information**: `#0065ed`, white text
+- **Highlight or alert**: `#f2625a`, white text
+- **Ink on light backgrounds**: `#414042`
+- **Ink on dark backgrounds**: `#e4eefd`
 
 Use Sea Green, Marigold and Coral when three things sit side by side, such as a claim's states or chart series. Add Cerulean fourth and Raspberry fifth.
 
